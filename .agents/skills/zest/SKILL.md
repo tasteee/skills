@@ -1,6 +1,6 @@
 ---
 name: zest
-description: Apply Hannah's Zest design system when creating or editing UI in a project that uses Zest.
+description: Apply the Zest design system when creating or editing UI in a project that uses Zest.
 ---
 
 # Zest

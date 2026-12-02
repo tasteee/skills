@@ -1,6 +1,6 @@
 ---
 name: coding-style
-description: Apply Hannah's readability and validation rules when writing, editing, refactoring, or reviewing code. Covers TypeScript, React, and Svelte when relevant.
+description: Use when writing, editing, refactoring, or reviewing code, including TypeScript, React, and Svelte.
 ---
 
 # Coding style
@@ -23,7 +23,7 @@ description: Apply Hannah's readability and validation rules when writing, editi
 - Never destructure parameters or props. Use dot notation, such as `input.firstName` or `props.isValid`.
 - Keep async code flat. Prefer `await` to chains, name results, and return early on failure. Never swallow errors silently. Use a broad catch only where the function can handle it.
 - Comment sparingly and only for intent, constraints, or non-obvious behavior. Use `//` only. Never use block comments. Aim for about 60 characters per line. Comment before a function only if the name leaves its purpose unclear.
-- Never run lint or Prettier. Run builds, type checks, or tests only rarely. Hannah handles validation.
+- Never run lint or Prettier. Run builds, type checks, or tests only rarely. The user handles validation.
 
 ## Example
 
